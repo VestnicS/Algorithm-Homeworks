@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\Windows\Programm Ingenery\Algorithm\Homeworks\Task 1\Task 1\Source.cpp(6,27): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\Windows\Programm Ingenery\Algorithm\Homeworks\Task 1\Task 1\Source.cpp(22,27): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Task 1.vcxproj -> D:\Windows\Programm Ingenery\Algorithm\Homeworks\Task 1\x64\Debug\Task 1.exe
